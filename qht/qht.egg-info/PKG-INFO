@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: qht
+Version: 0.1.0
+Summary: Quantum-Inspired Hybrid Transformers for CPU-only GPT models
+Author: Your Name
+Author-email: your.email@example.com
+Requires-Python: >=3.8
+Requires-Dist: torch>=2.0.0
+Requires-Dist: matplotlib>=3.0.0
+Requires-Dist: numpy>=1.18.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
